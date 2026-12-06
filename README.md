@@ -1,1 +1,0 @@
-# One-Prompt-Is-All-You-Need-for-Next.js-Better-Auth-PostgreSQL
